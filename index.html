@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>pomo log</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <div id="clock" class="clock">25:00</div>
+    <p id="active" class="active-task">No task selected</p>
+
+    <div class="controls">
+      <button id="toggle" class="primary">Start</button>
+      <button id="reset">Reset</button>
+      <button id="finish">Finish</button>
+    </div>
+
+    <form id="form" autocomplete="off">
+      <input id="input" placeholder="Add a task..." maxlength="80" />
+      <button type="submit">Add</button>
+    </form>
+
+    <ul id="tasks"></ul>
+    <p class="hint">R: reset</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
